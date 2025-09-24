@@ -76,6 +76,20 @@ class Configuration
     protected $password = '';
 
     /**
+     * Client ID for OAuth2 authentication
+     *
+     * @var string
+     */
+    protected $clientId = 'o5U_f0aNEz09iP-1F-eC';
+
+    /**
+     * Client Secret for OAuth2 authentication
+     *
+     * @var string
+     */
+    protected $clientSecret = 'RiE4B7mmODS3msEyVgwxcq2WaIcnaZaHIzIqNhyy';
+
+    /**
      * The host
      *
      * @var string
@@ -237,6 +251,52 @@ class Configuration
     public function getPassword()
     {
         return $this->password;
+    }
+
+    /**
+     * Sets the client ID for OAuth2 authentication
+     *
+     * @param string $clientId Client ID for OAuth2 authentication
+     *
+     * @return $this
+     */
+    public function setClientId($clientId)
+    {
+        $this->clientId = $clientId;
+        return $this;
+    }
+
+    /**
+     * Gets the client ID for OAuth2 authentication
+     *
+     * @return string Client ID for OAuth2 authentication
+     */
+    public function getClientId()
+    {
+        return $this->clientId;
+    }
+
+    /**
+     * Sets the client secret for OAuth2 authentication
+     *
+     * @param string $clientSecret Client secret for OAuth2 authentication
+     *
+     * @return $this
+     */
+    public function setClientSecret($clientSecret)
+    {
+        $this->clientSecret = $clientSecret;
+        return $this;
+    }
+
+    /**
+     * Gets the client secret for OAuth2 authentication
+     *
+     * @return string Client secret for OAuth2 authentication
+     */
+    public function getClientSecret()
+    {
+        return $this->clientSecret;
     }
 
     /**

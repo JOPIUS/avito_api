@@ -48,6 +48,22 @@ composer install
 ./vendor/bin/phpunit
 ```
 
+## Конфигурация по умолчанию
+
+Библиотека уже содержит предустановленные ключи для быстрого начала работы:
+- **Client ID**: `o5U_f0aNEz09iP-1F-eC`
+- **Client Secret**: `RiE4B7mmODS3msEyVgwxcq2WaIcnaZaHIzIqNhyy`
+
+Эти ключи автоматически используются при создании экземпляра конфигурации. При необходимости их можно переопределить.
+
+## Быстрый старт
+
+Для демонстрации базового использования с предустановленными ключами запустите:
+
+```bash
+php example.php
+```
+
 ## Getting Started
 
 Please follow the [installation procedure](#installation--usage) and then run the following:
@@ -56,14 +72,22 @@ Please follow the [installation procedure](#installation--usage) and then run th
 <?php
 require_once(__DIR__ . '/vendor/autoload.php');
 
+// Создаем конфигурацию с предустановленными ключами
+$config = Swagger\Client\Configuration::getDefaultConfiguration();
+// Ключи уже установлены по умолчанию, но можно переопределить при необходимости
+// $config->setClientId('your_client_id');
+// $config->setClientSecret('your_client_secret');
+
 $apiInstance = new Swagger\Client\Api\AccessApi(
     // If you want use custom http client, pass your client which implements `GuzzleHttp\ClientInterface`.
     // This is optional, `GuzzleHttp\Client` will be used as default.
-    new GuzzleHttp\Client()
+    new GuzzleHttp\Client(),
+    $config
 );
-$grant_type = "grant_type_example"; // string | Тип OAuth flow. В данный момент поддерживается только client_credentials
-$client_id = "client_id_example"; // string | 
-$client_secret = "client_secret_example"; // string | 
+
+$grant_type = "client_credentials"; // string | Тип OAuth flow. В данный момент поддерживается только client_credentials
+$client_id = $config->getClientId(); // string | Используем предустановленный Client ID
+$client_secret = $config->getClientSecret(); // string | Используем предустановленный Client Secret
 
 try {
     $result = $apiInstance->getAccessToken($grant_type, $client_id, $client_secret);

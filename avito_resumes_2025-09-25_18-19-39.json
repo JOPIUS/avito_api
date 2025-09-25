@@ -1,0 +1,62 @@
+[
+    {
+        "id": 7680363577,
+        "title": "Web-программист",
+        "age": 18,
+        "salary": 60000,
+        "experience": 1,
+        "specialization": "Без опыта, студенты",
+        "education_level": "special-secondary",
+        "location": "Москва, улица Генерала Белова",
+        "updated_at": "2025-09-25T15:30:57",
+        "is_purchased": false
+    },
+    {
+        "id": 7613182534,
+        "title": "Junior Database \/ Data Analyst",
+        "age": 24,
+        "salary": null,
+        "experience": 4,
+        "specialization": "IT, интернет, телеком",
+        "education_level": "higher",
+        "location": "Москва, Кавказский бульвар",
+        "updated_at": "2025-09-25T13:56:19",
+        "is_purchased": false
+    },
+    {
+        "id": 4165804429,
+        "title": "Оператор фрезерного станка с чпу (Программист уп)",
+        "age": 51,
+        "salary": 100000,
+        "experience": 17,
+        "specialization": "Производство, сырьё, с\/х",
+        "education_level": "higher",
+        "location": "Москва, Амурская улица, 62",
+        "updated_at": "2024-06-08T05:10:20",
+        "is_purchased": false
+    },
+    {
+        "id": 7734846891,
+        "title": "Программист",
+        "age": 22,
+        "salary": null,
+        "experience": 0,
+        "specialization": "IT, интернет, телеком",
+        "education_level": "unfinished-higher",
+        "location": "Москва, Западный административный округ, район Тропарёво-Никулино",
+        "updated_at": "2025-09-25T12:33:44",
+        "is_purchased": false
+    },
+    {
+        "id": 7659836768,
+        "title": "Программист PHP",
+        "age": 47,
+        "salary": 75000,
+        "experience": 0,
+        "specialization": "IT, интернет, телеком",
+        "education_level": "secondary",
+        "location": "Москва, Боровское шоссе, 29",
+        "updated_at": "2025-09-23T06:13:11",
+        "is_purchased": false
+    }
+]

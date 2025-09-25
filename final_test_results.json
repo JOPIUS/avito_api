@@ -1,0 +1,62 @@
+[
+    {
+        "id": 2641704234,
+        "title": "Html верстальщик, Frontend developer React",
+        "age": 38,
+        "salary": null,
+        "experience": 1,
+        "specialization": "IT, интернет, телеком",
+        "education_level": "higher",
+        "location": "Москва, Болотниковская улица, 8к1",
+        "updated_at": "2023-06-20T21:55:03",
+        "is_purchased": false
+    },
+    {
+        "id": 7667807411,
+        "title": "C# lead developer, консультант и девелопер по",
+        "age": 41,
+        "salary": null,
+        "experience": 20,
+        "specialization": "IT, интернет, телеком",
+        "education_level": "higher",
+        "location": "Москва, Алтуфьевское шоссе, 78",
+        "updated_at": "2025-09-18T18:39:21",
+        "is_purchased": false
+    },
+    {
+        "id": 7631144509,
+        "title": "Python разработчик",
+        "age": 16,
+        "salary": null,
+        "experience": 1,
+        "specialization": "IT, интернет, телеком",
+        "education_level": "secondary",
+        "location": "Ленинградское ш., 108",
+        "updated_at": "2025-09-15T10:51:08",
+        "is_purchased": false
+    },
+    {
+        "id": 7651794795,
+        "title": "Data Scientist, IT Product-менеджер, Аналитик",
+        "age": 27,
+        "salary": null,
+        "experience": 6,
+        "specialization": "IT, интернет, телеком",
+        "education_level": "higher",
+        "location": "Москва",
+        "updated_at": "2025-09-14T17:04:47",
+        "is_purchased": false
+    },
+    {
+        "id": 7648677973,
+        "title": "3D визуализация интерьера \/ экстерьера - удаленно",
+        "age": 44,
+        "salary": 98000,
+        "experience": 4,
+        "specialization": "IT, интернет, телеком",
+        "education_level": "higher",
+        "location": "Москва, Люсиновская улица",
+        "updated_at": "2025-09-13T14:09:50",
+        "is_purchased": false
+    }
+]

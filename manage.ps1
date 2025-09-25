@@ -1,6 +1,11 @@
-# Avito API Парсер - PowerShell управление
+# Avito API Парсер - PowerShell управление (обновленная версия)
 # Установка кодировки UTF-8
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
+
+param(
+    [Parameter(Position=0)]
+    [string]$Command = "help"
+)
 
 Write-Host "🚀 Avito API Парсер - PowerShell интерфейс" -ForegroundColor Green
 Write-Host "============================================" -ForegroundColor Green

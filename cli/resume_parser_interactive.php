@@ -18,12 +18,17 @@ class InteractiveAvitoResumeParser {
     private $accessToken;
     private $locations;
     private $specializations;
+    private $logFile;
     
     public function __construct() {
         $this->httpClient = new Client([
             'base_uri' => 'https://api.avito.ru',
             'timeout' => 30
         ]);
+        
+        // Инициализируем лог файл
+        $this->logFile = 'avito_parser_debug_' . date('Y-m-d_H-i-s') . '.log';
+        $this->log("🚀 Инициализация парсера", true);
         
         // Загружаем справочники
         $this->locations = require __DIR__ . '/../data/locations_full.php';
@@ -34,11 +39,31 @@ class InteractiveAvitoResumeParser {
     }
     
     /**
+     * Логирование сообщений на экран и в файл
+     */
+    private function log($message, $toScreen = false) {
+        $timestamp = date('Y-m-d H:i:s');
+        $logEntry = "[$timestamp] $message\n";
+        
+        // Записываем в файл
+        file_put_contents($this->logFile, $logEntry, FILE_APPEND | LOCK_EX);
+        
+        // Выводим на экран если нужно
+        if ($toScreen) {
+            echo $message . "\n";
+        }
+    }
+    
+    /**
      * Авторизация в API
      */
     public function authenticate() {
         try {
             echo "🔐 Авторизация в API...\n";
+            $this->log("Начало авторизации", true);
+            $this->log("Client ID: {$this->clientId}");
+            $this->log("Client Secret: " . substr($this->clientSecret, 0, 8) . "...");
+            
             $response = $this->httpClient->post('/token', [
                 'form_params' => [
                     'grant_type' => 'client_credentials',
@@ -50,12 +75,21 @@ class InteractiveAvitoResumeParser {
                 ]
             ]);
             
-            $data = json_decode($response->getBody()->getContents(), true);
+            $statusCode = $response->getStatusCode();
+            $this->log("Статус ответа авторизации: $statusCode");
+            
+            $responseBody = $response->getBody()->getContents();
+            $this->log("Тело ответа авторизации: $responseBody");
+            
+            $data = json_decode($responseBody, true);
             $this->accessToken = $data['access_token'];
             
+            $this->log("Access Token получен: " . substr($this->accessToken, 0, 20) . "...");
             echo "✅ Авторизация успешна! Токен получен.\n\n";
             return true;
         } catch (Exception $e) {
+            $this->log("Ошибка авторизации: " . $e->getMessage());
+            $this->log("Код ошибки: " . $e->getCode());
             echo "❌ Ошибка авторизации: " . $e->getMessage() . "\n";
             return false;
         }
@@ -343,6 +377,10 @@ class InteractiveAvitoResumeParser {
      * Многопоточный поиск резюме
      */
     public function searchResumesMultithreaded($params, $threads = 30) {
+        $this->log("=== НАЧАЛО МНОГОПОТОЧНОГО ПОИСКА ===", true);
+        $this->log("Количество потоков: $threads");
+        $this->log("Параметры поиска: " . json_encode($params, JSON_UNESCAPED_UNICODE));
+        
         echo "\n🔍 Запуск поиска резюме в {$threads} потоков...\n";
         echo "Параметры поиска:\n";
         
@@ -379,18 +417,45 @@ class InteractiveAvitoResumeParser {
             $errorCount = 0;
             
             foreach ($responses as $index => $response) {
+                $this->log("Обработка ответа для страницы " . ($index + 1));
+                
                 if ($response['state'] === 'fulfilled') {
                     $data = $response['value'];
+                    $this->log("Страница " . ($index + 1) . " - запрос успешен");
+                    $this->log("Структура ответа страницы " . ($index + 1) . ": " . json_encode(array_keys($data ?? []), JSON_UNESCAPED_UNICODE));
+                    
                     if (isset($data['results']) && is_array($data['results'])) {
                         $allResumes = array_merge($allResumes, $data['results']);
                         $successCount++;
+                        $this->log("Страница " . ($index + 1) . " - найдено " . count($data['results']) . " резюме");
                         echo "✅ Страница " . ($index + 1) . ": " . count($data['results']) . " резюме\n";
+                    } elseif (isset($data['resumes']) && is_array($data['resumes'])) {
+                        // Основная структура ответа Avito API
+                        $allResumes = array_merge($allResumes, $data['resumes']);
+                        $successCount++;
+                        $this->log("Страница " . ($index + 1) . " - найдено " . count($data['resumes']) . " резюме (в поле resumes)");
+                        echo "✅ Страница " . ($index + 1) . ": " . count($data['resumes']) . " резюме\n";
+                    } elseif (isset($data['data']) && is_array($data['data'])) {
+                        // Альтернативная структура ответа
+                        $allResumes = array_merge($allResumes, $data['data']);
+                        $successCount++;
+                        $this->log("Страница " . ($index + 1) . " - найдено " . count($data['data']) . " резюме (в поле data)");
+                        echo "✅ Страница " . ($index + 1) . ": " . count($data['data']) . " резюме (data)\n";
+                    } else {
+                        $this->log("Страница " . ($index + 1) . " - нет поля results или data в ответе");
+                        $this->log("Полный ответ страницы " . ($index + 1) . ": " . json_encode($data, JSON_UNESCAPED_UNICODE));
                     }
                 } else {
                     $errorCount++;
+                    $this->log("Ошибка на странице " . ($index + 1) . ": " . $response['reason']->getMessage());
                     echo "❌ Ошибка на странице " . ($index + 1) . ": " . $response['reason']->getMessage() . "\n";
                 }
             }
+            
+            $this->log("=== ИТОГИ ПОИСКА ===");
+            $this->log("Успешных запросов: $successCount");
+            $this->log("Ошибок: $errorCount");
+            $this->log("Всего найдено резюме: " . count($allResumes));
             
             echo "\n📈 Статистика:\n";
             echo "  Успешных запросов: {$successCount}\n";
@@ -398,13 +463,19 @@ class InteractiveAvitoResumeParser {
             echo "  Всего найдено резюме: " . count($allResumes) . "\n\n";
             
             if (!empty($allResumes)) {
+                $this->log("Переход к сохранению результатов");
                 $this->saveResults($allResumes, $params);
             } else {
+                $this->log("Резюме не найдены - завершение работы", true);
                 echo "❌ Резюме не найдены\n";
+                echo "\n📄 Детальный лог сохранен в файл: {$this->logFile}\n";
             }
             
         } catch (Exception $e) {
+            $this->log("КРИТИЧЕСКАЯ ОШИБКА: " . $e->getMessage());
+            $this->log("Стек вызовов: " . $e->getTraceAsString());
             echo "❌ Ошибка при выполнении многопоточного поиска: " . $e->getMessage() . "\n";
+            echo "📄 Детальный лог сохранен в файл: {$this->logFile}\n";
         }
     }
     
@@ -412,18 +483,45 @@ class InteractiveAvitoResumeParser {
      * Создание промиса для поиска на одной странице
      */
     private function createSearchPromise($params, $page) {
-        $queryString = http_build_query(array_filter($params, function($value) {
+        $filteredParams = array_filter($params, function($value) {
             return $value !== null && $value !== '';
-        }));
+        });
         
-        return $this->httpClient->getAsync('/job/v1/resumes/?' . $queryString, [
+        $queryString = http_build_query($filteredParams);
+        $fullUrl = '/job/v1/resumes/?' . $queryString;
+        
+        $this->log("Создание запроса для страницы $page");
+        $this->log("URL: $fullUrl");
+        $this->log("Параметры: " . json_encode($filteredParams, JSON_UNESCAPED_UNICODE));
+        $this->log("Токен: " . substr($this->accessToken, 0, 20) . "...");
+        
+        return $this->httpClient->getAsync($fullUrl, [
             'headers' => [
                 'Authorization' => 'Bearer ' . $this->accessToken,
                 'Content-Type' => 'application/json'
             ]
         ])->then(function($response) use ($page) {
-            $data = json_decode($response->getBody()->getContents(), true);
+            $statusCode = $response->getStatusCode();
+            $responseBody = $response->getBody()->getContents();
+            
+            $this->log("Ответ для страницы $page - статус: $statusCode");
+            $this->log("Ответ для страницы $page - размер: " . strlen($responseBody) . " байт");
+            $this->log("Ответ для страницы $page - тело: " . substr($responseBody, 0, 500) . "...");
+            
+            $data = json_decode($responseBody, true);
+            
+            if ($data === null) {
+                $this->log("Ошибка JSON декодирования для страницы $page");
+            } else {
+                $this->log("JSON успешно декодирован для страницы $page");
+                $this->log("Структура ответа для страницы $page: " . implode(', ', array_keys($data)));
+            }
+            
             return $data;
+        })->otherwise(function($reason) use ($page) {
+            $this->log("Ошибка запроса для страницы $page: " . $reason->getMessage());
+            $this->log("Код ошибки для страницы $page: " . $reason->getCode());
+            throw $reason;
         });
     }
     

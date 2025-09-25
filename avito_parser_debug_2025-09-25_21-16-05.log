@@ -1,0 +1,146 @@
+[2025-09-25 21:16:05] 🚀 Инициализация парсера
+[2025-09-25 21:16:05] Начало авторизации
+[2025-09-25 21:16:05] Client ID: o5U_f0aNEz09iP-1F-eC
+[2025-09-25 21:16:05] Client Secret: RiE4B7mm...
+[2025-09-25 21:16:06] Статус ответа авторизации: 200
+[2025-09-25 21:16:06] Тело ответа авторизации: {"access_token":"G543gl9DQfmSyGlOZycVhQYnEJOCQr0maEedQaX2","expires_in":86400,"token_type":"Bearer"}
+
+[2025-09-25 21:16:06] Access Token получен: G543gl9DQfmSyGlOZycV...
+[2025-09-25 21:17:17] === НАЧАЛО МНОГОПОТОЧНОГО ПОИСКА ===
+[2025-09-25 21:17:17] Количество потоков: 10
+[2025-09-25 21:17:17] Параметры поиска: {"age_min":18,"age_max":55,"query":"рабочий","updated_than":"2025-09-22T21:16:23+00:00","gender":"male","experience_min":1,"schedule":"fly-in-fly-out,full-day","salary_min":66000,"salary_max":130000,"business_trip_readiness":"ready"}
+[2025-09-25 21:17:17] Создание запроса для страницы 1
+[2025-09-25 21:17:17] URL: /job/v1/resumes/?age_min=18&age_max=55&query=%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9&updated_than=2025-09-22T21%3A16%3A23%2B00%3A00&gender=male&experience_min=1&schedule=fly-in-fly-out%2Cfull-day&salary_min=66000&salary_max=130000&business_trip_readiness=ready&page=1&per_page=50
+[2025-09-25 21:17:17] Параметры: {"age_min":18,"age_max":55,"query":"рабочий","updated_than":"2025-09-22T21:16:23+00:00","gender":"male","experience_min":1,"schedule":"fly-in-fly-out,full-day","salary_min":66000,"salary_max":130000,"business_trip_readiness":"ready","page":1,"per_page":50}
+[2025-09-25 21:17:17] Токен: G543gl9DQfmSyGlOZycV...
+[2025-09-25 21:17:17] Создание запроса для страницы 2
+[2025-09-25 21:17:17] URL: /job/v1/resumes/?age_min=18&age_max=55&query=%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9&updated_than=2025-09-22T21%3A16%3A23%2B00%3A00&gender=male&experience_min=1&schedule=fly-in-fly-out%2Cfull-day&salary_min=66000&salary_max=130000&business_trip_readiness=ready&page=2&per_page=50
+[2025-09-25 21:17:17] Параметры: {"age_min":18,"age_max":55,"query":"рабочий","updated_than":"2025-09-22T21:16:23+00:00","gender":"male","experience_min":1,"schedule":"fly-in-fly-out,full-day","salary_min":66000,"salary_max":130000,"business_trip_readiness":"ready","page":2,"per_page":50}
+[2025-09-25 21:17:17] Токен: G543gl9DQfmSyGlOZycV...
+[2025-09-25 21:17:17] Создание запроса для страницы 3
+[2025-09-25 21:17:17] URL: /job/v1/resumes/?age_min=18&age_max=55&query=%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9&updated_than=2025-09-22T21%3A16%3A23%2B00%3A00&gender=male&experience_min=1&schedule=fly-in-fly-out%2Cfull-day&salary_min=66000&salary_max=130000&business_trip_readiness=ready&page=3&per_page=50
+[2025-09-25 21:17:17] Параметры: {"age_min":18,"age_max":55,"query":"рабочий","updated_than":"2025-09-22T21:16:23+00:00","gender":"male","experience_min":1,"schedule":"fly-in-fly-out,full-day","salary_min":66000,"salary_max":130000,"business_trip_readiness":"ready","page":3,"per_page":50}
+[2025-09-25 21:17:17] Токен: G543gl9DQfmSyGlOZycV...
+[2025-09-25 21:17:17] Создание запроса для страницы 4
+[2025-09-25 21:17:17] URL: /job/v1/resumes/?age_min=18&age_max=55&query=%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9&updated_than=2025-09-22T21%3A16%3A23%2B00%3A00&gender=male&experience_min=1&schedule=fly-in-fly-out%2Cfull-day&salary_min=66000&salary_max=130000&business_trip_readiness=ready&page=4&per_page=50
+[2025-09-25 21:17:17] Параметры: {"age_min":18,"age_max":55,"query":"рабочий","updated_than":"2025-09-22T21:16:23+00:00","gender":"male","experience_min":1,"schedule":"fly-in-fly-out,full-day","salary_min":66000,"salary_max":130000,"business_trip_readiness":"ready","page":4,"per_page":50}
+[2025-09-25 21:17:17] Токен: G543gl9DQfmSyGlOZycV...
+[2025-09-25 21:17:17] Создание запроса для страницы 5
+[2025-09-25 21:17:17] URL: /job/v1/resumes/?age_min=18&age_max=55&query=%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9&updated_than=2025-09-22T21%3A16%3A23%2B00%3A00&gender=male&experience_min=1&schedule=fly-in-fly-out%2Cfull-day&salary_min=66000&salary_max=130000&business_trip_readiness=ready&page=5&per_page=50
+[2025-09-25 21:17:17] Параметры: {"age_min":18,"age_max":55,"query":"рабочий","updated_than":"2025-09-22T21:16:23+00:00","gender":"male","experience_min":1,"schedule":"fly-in-fly-out,full-day","salary_min":66000,"salary_max":130000,"business_trip_readiness":"ready","page":5,"per_page":50}
+[2025-09-25 21:17:17] Токен: G543gl9DQfmSyGlOZycV...
+[2025-09-25 21:17:17] Создание запроса для страницы 6
+[2025-09-25 21:17:17] URL: /job/v1/resumes/?age_min=18&age_max=55&query=%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9&updated_than=2025-09-22T21%3A16%3A23%2B00%3A00&gender=male&experience_min=1&schedule=fly-in-fly-out%2Cfull-day&salary_min=66000&salary_max=130000&business_trip_readiness=ready&page=6&per_page=50
+[2025-09-25 21:17:17] Параметры: {"age_min":18,"age_max":55,"query":"рабочий","updated_than":"2025-09-22T21:16:23+00:00","gender":"male","experience_min":1,"schedule":"fly-in-fly-out,full-day","salary_min":66000,"salary_max":130000,"business_trip_readiness":"ready","page":6,"per_page":50}
+[2025-09-25 21:17:17] Токен: G543gl9DQfmSyGlOZycV...
+[2025-09-25 21:17:17] Создание запроса для страницы 7
+[2025-09-25 21:17:17] URL: /job/v1/resumes/?age_min=18&age_max=55&query=%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9&updated_than=2025-09-22T21%3A16%3A23%2B00%3A00&gender=male&experience_min=1&schedule=fly-in-fly-out%2Cfull-day&salary_min=66000&salary_max=130000&business_trip_readiness=ready&page=7&per_page=50
+[2025-09-25 21:17:17] Параметры: {"age_min":18,"age_max":55,"query":"рабочий","updated_than":"2025-09-22T21:16:23+00:00","gender":"male","experience_min":1,"schedule":"fly-in-fly-out,full-day","salary_min":66000,"salary_max":130000,"business_trip_readiness":"ready","page":7,"per_page":50}
+[2025-09-25 21:17:17] Токен: G543gl9DQfmSyGlOZycV...
+[2025-09-25 21:17:17] Создание запроса для страницы 8
+[2025-09-25 21:17:17] URL: /job/v1/resumes/?age_min=18&age_max=55&query=%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9&updated_than=2025-09-22T21%3A16%3A23%2B00%3A00&gender=male&experience_min=1&schedule=fly-in-fly-out%2Cfull-day&salary_min=66000&salary_max=130000&business_trip_readiness=ready&page=8&per_page=50
+[2025-09-25 21:17:17] Параметры: {"age_min":18,"age_max":55,"query":"рабочий","updated_than":"2025-09-22T21:16:23+00:00","gender":"male","experience_min":1,"schedule":"fly-in-fly-out,full-day","salary_min":66000,"salary_max":130000,"business_trip_readiness":"ready","page":8,"per_page":50}
+[2025-09-25 21:17:17] Токен: G543gl9DQfmSyGlOZycV...
+[2025-09-25 21:17:17] Создание запроса для страницы 9
+[2025-09-25 21:17:17] URL: /job/v1/resumes/?age_min=18&age_max=55&query=%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9&updated_than=2025-09-22T21%3A16%3A23%2B00%3A00&gender=male&experience_min=1&schedule=fly-in-fly-out%2Cfull-day&salary_min=66000&salary_max=130000&business_trip_readiness=ready&page=9&per_page=50
+[2025-09-25 21:17:17] Параметры: {"age_min":18,"age_max":55,"query":"рабочий","updated_than":"2025-09-22T21:16:23+00:00","gender":"male","experience_min":1,"schedule":"fly-in-fly-out,full-day","salary_min":66000,"salary_max":130000,"business_trip_readiness":"ready","page":9,"per_page":50}
+[2025-09-25 21:17:17] Токен: G543gl9DQfmSyGlOZycV...
+[2025-09-25 21:17:17] Создание запроса для страницы 10
+[2025-09-25 21:17:17] URL: /job/v1/resumes/?age_min=18&age_max=55&query=%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9&updated_than=2025-09-22T21%3A16%3A23%2B00%3A00&gender=male&experience_min=1&schedule=fly-in-fly-out%2Cfull-day&salary_min=66000&salary_max=130000&business_trip_readiness=ready&page=10&per_page=50
+[2025-09-25 21:17:17] Параметры: {"age_min":18,"age_max":55,"query":"рабочий","updated_than":"2025-09-22T21:16:23+00:00","gender":"male","experience_min":1,"schedule":"fly-in-fly-out,full-day","salary_min":66000,"salary_max":130000,"business_trip_readiness":"ready","page":10,"per_page":50}
+[2025-09-25 21:17:17] Токен: G543gl9DQfmSyGlOZycV...
+[2025-09-25 21:17:21] Ответ для страницы 5 - статус: 200
+[2025-09-25 21:17:21] Ответ для страницы 5 - размер: 25755 байт
+[2025-09-25 21:17:21] Ответ для страницы 5 - тело: {"meta":{"cursor":1758835039,"page":5,"pages":66,"per_page":50},"resumes":[{"age":43,"created_at":"2024-10-09T02:26:29","education_level":"special-secondary","gender":"male","id":4554116362,"is_purchased":false,"location":{"id":650910,"title":"Республика Хакасия, Абакан, Первомайская площадь"},"nationality":{"id":15973,"title":"Россия"},"salary":100000,"specialization":{"id":10170,"title":"Транспорт, логистика"},"title":"Води�...
+[2025-09-25 21:17:21] JSON успешно декодирован для страницы 5
+[2025-09-25 21:17:21] Структура ответа для страницы 5: meta, resumes
+[2025-09-25 21:17:21] Ответ для страницы 4 - статус: 200
+[2025-09-25 21:17:21] Ответ для страницы 4 - размер: 26331 байт
+[2025-09-25 21:17:21] Ответ для страницы 4 - тело: {"meta":{"cursor":1758835039,"page":4,"pages":66,"per_page":50},"resumes":[{"age":18,"created_at":"2025-09-19T20:40:23","education_level":"secondary","gender":"male","id":7596277404,"is_purchased":false,"location":{"id":653240,"title":"Санкт-Петербург, Ленинский проспект, 55к3"},"nationality":{"id":15973,"title":"Россия"},"salary":100000,"specialization":{"id":10191,"title":"Административная работа"},"title":"Управляющий","to...
+[2025-09-25 21:17:21] JSON успешно декодирован для страницы 4
+[2025-09-25 21:17:21] Структура ответа для страницы 4: meta, resumes
+[2025-09-25 21:17:21] Ответ для страницы 1 - статус: 200
+[2025-09-25 21:17:21] Ответ для страницы 1 - размер: 28239 байт
+[2025-09-25 21:17:21] Ответ для страницы 1 - тело: {"meta":{"cursor":1758835039,"page":1,"pages":66,"per_page":50},"resumes":[{"age":48,"created_at":"2025-09-25T07:14:33","driver_licence":"yes","driver_licence_category":["b","c"],"education_level":"higher","gender":"male","id":7652555854,"is_purchased":false,"location":{"id":650510,"title":"Республика Татарстан, Набережные Челны, бульвар Домостроителей"},"nationality":{"id":15973,"title":"Россия"},"salary":120000,"specialization":{"id"...
+[2025-09-25 21:17:21] JSON успешно декодирован для страницы 1
+[2025-09-25 21:17:21] Структура ответа для страницы 1: meta, resumes
+[2025-09-25 21:17:22] Ответ для страницы 2 - статус: 200
+[2025-09-25 21:17:22] Ответ для страницы 2 - размер: 25795 байт
+[2025-09-25 21:17:22] Ответ для страницы 2 - тело: {"meta":{"cursor":1758835039,"page":2,"pages":66,"per_page":50},"resumes":[{"age":32,"created_at":"2025-09-24T11:17:55","driver_licence":"yes","driver_licence_category":["b"],"driving_experience":"more-than-three-years","education_level":"higher","gender":"male","id":7664291206,"is_purchased":false,"location":{"id":631270,"title":"Кемерово"},"nationality":{"id":15973,"title":"Россия"},"salary":100000,"specialization":{"id":10193,"title":"Производство, сырьё, с/х"...
+[2025-09-25 21:17:22] JSON успешно декодирован для страницы 2
+[2025-09-25 21:17:22] Структура ответа для страницы 2: meta, resumes
+[2025-09-25 21:17:22] Ответ для страницы 3 - статус: 200
+[2025-09-25 21:17:22] Ответ для страницы 3 - размер: 26013 байт
+[2025-09-25 21:17:22] Ответ для страницы 3 - тело: {"meta":{"cursor":1758835039,"page":3,"pages":66,"per_page":50},"resumes":[{"age":40,"created_at":"2020-05-18T09:02:08","education_level":"higher","gender":"male","id":1944700041,"is_purchased":false,"location":{"id":662240,"title":"Чувашская Республика — Чувашия, Шумерля, улица Косточкина, 16"},"nationality":{"id":15973,"title":"Россия"},"salary":120000,"specialization":{"id":10172,"title":"Строительство"},"title":"Масте�...
+[2025-09-25 21:17:22] JSON успешно декодирован для страницы 3
+[2025-09-25 21:17:22] Структура ответа для страницы 3: meta, resumes
+[2025-09-25 21:17:22] Ответ для страницы 6 - статус: 200
+[2025-09-25 21:17:22] Ответ для страницы 6 - размер: 28146 байт
+[2025-09-25 21:17:22] Ответ для страницы 6 - тело: {"meta":{"cursor":1758835040,"page":6,"pages":66,"per_page":50},"resumes":[{"age":28,"created_at":"2023-03-15T16:57:35","education_level":"higher","gender":"male","id":2814022753,"is_purchased":false,"location":{"id":637640,"title":"Москва, проспект 60-летия Октября, 12"},"medical_book":"no","nationality":{"id":15973,"title":"Россия"},"salary":100000,"specialization":{"id":10190,"title":"Юриспруденция"},"title":"Юрист","total_experience":3,"updat...
+[2025-09-25 21:17:22] JSON успешно декодирован для страницы 6
+[2025-09-25 21:17:22] Структура ответа для страницы 6: meta, resumes
+[2025-09-25 21:17:23] Ответ для страницы 7 - статус: 200
+[2025-09-25 21:17:23] Ответ для страницы 7 - размер: 26533 байт
+[2025-09-25 21:17:23] Ответ для страницы 7 - тело: {"meta":{"cursor":1758835040,"page":7,"pages":66,"per_page":50},"resumes":[{"age":36,"created_at":"2025-09-13T13:36:55","driver_licence":"yes","driver_licence_category":["b","c","m"],"education_level":"higher","gender":"male","id":7702434833,"is_purchased":false,"location":{"id":654070,"title":"Свердловская область, Екатеринбург"},"medical_book":"yes","nationality":{"id":15973,"title":"Россия"},"own_transport":"car","salary":100000,"specialization":{"id":1019...
+[2025-09-25 21:17:23] JSON успешно декодирован для страницы 7
+[2025-09-25 21:17:23] Структура ответа для страницы 7: meta, resumes
+[2025-09-25 21:17:23] Ответ для страницы 8 - статус: 200
+[2025-09-25 21:17:23] Ответ для страницы 8 - размер: 25786 байт
+[2025-09-25 21:17:23] Ответ для страницы 8 - тело: {"meta":{"cursor":1758835040,"page":8,"pages":66,"per_page":50},"resumes":[{"age":38,"created_at":"2024-04-22T18:24:17","education_level":"special-secondary","gender":"male","id":3984403501,"is_purchased":false,"location":{"id":637640,"title":"Москва, Пролетарский проспект, 16к2"},"nationality":{"id":15973,"title":"Россия"},"salary":120000,"specialization":{"id":10180,"title":"Автомобильный бизнес"},"title":"Менеджер по продажа...
+[2025-09-25 21:17:23] JSON успешно декодирован для страницы 8
+[2025-09-25 21:17:23] Структура ответа для страницы 8: meta, resumes
+[2025-09-25 21:17:23] Ответ для страницы 10 - статус: 200
+[2025-09-25 21:17:23] Ответ для страницы 10 - размер: 26421 байт
+[2025-09-25 21:17:23] Ответ для страницы 10 - тело: {"meta":{"cursor":1758835040,"page":10,"pages":66,"per_page":50},"resumes":[{"age":40,"created_at":"2015-09-06T09:42:09","driver_licence":"yes","driver_licence_category":["b"],"driving_experience":"more-than-three-years","education_level":"higher","gender":"male","id":636857266,"is_purchased":false,"location":{"id":662810,"title":"Ярославль, улица Мамонтова, 8"},"nationality":{"id":15973,"title":"Россия"},"own_transport":"no","salary":80000,"specialization":{"id":101...
+[2025-09-25 21:17:23] JSON успешно декодирован для страницы 10
+[2025-09-25 21:17:23] Структура ответа для страницы 10: meta, resumes
+[2025-09-25 21:17:23] Ответ для страницы 9 - статус: 200
+[2025-09-25 21:17:23] Ответ для страницы 9 - размер: 27261 байт
+[2025-09-25 21:17:23] Ответ для страницы 9 - тело: {"meta":{"cursor":1758835041,"page":9,"pages":66,"per_page":50},"resumes":[{"age":35,"created_at":"2025-09-08T07:50:29","education_level":"unfinished-higher","gender":"male","id":7644597895,"is_purchased":false,"location":{"id":658090,"title":"Тульская обл., Узловая"},"nationality":{"id":15973,"title":"Россия"},"salary":80000,"specialization":{"id":10166,"title":"IT, интернет, телеком"},"title":"Менеджер, компьютерщик, рабочий","t...
+[2025-09-25 21:17:23] JSON успешно декодирован для страницы 9
+[2025-09-25 21:17:23] Структура ответа для страницы 9: meta, resumes
+[2025-09-25 21:17:23] Обработка ответа для страницы 1
+[2025-09-25 21:17:23] Страница 1 - запрос успешен
+[2025-09-25 21:17:23] Структура ответа страницы 1: ["meta","resumes"]
+[2025-09-25 21:17:23] Страница 1 - найдено 50 резюме (в поле resumes)
+[2025-09-25 21:17:23] Обработка ответа для страницы 2
+[2025-09-25 21:17:23] Страница 2 - запрос успешен
+[2025-09-25 21:17:23] Структура ответа страницы 2: ["meta","resumes"]
+[2025-09-25 21:17:23] Страница 2 - найдено 50 резюме (в поле resumes)
+[2025-09-25 21:17:23] Обработка ответа для страницы 3
+[2025-09-25 21:17:23] Страница 3 - запрос успешен
+[2025-09-25 21:17:23] Структура ответа страницы 3: ["meta","resumes"]
+[2025-09-25 21:17:23] Страница 3 - найдено 50 резюме (в поле resumes)
+[2025-09-25 21:17:23] Обработка ответа для страницы 4
+[2025-09-25 21:17:23] Страница 4 - запрос успешен
+[2025-09-25 21:17:23] Структура ответа страницы 4: ["meta","resumes"]
+[2025-09-25 21:17:23] Страница 4 - найдено 50 резюме (в поле resumes)
+[2025-09-25 21:17:23] Обработка ответа для страницы 5
+[2025-09-25 21:17:23] Страница 5 - запрос успешен
+[2025-09-25 21:17:23] Структура ответа страницы 5: ["meta","resumes"]
+[2025-09-25 21:17:23] Страница 5 - найдено 50 резюме (в поле resumes)
+[2025-09-25 21:17:23] Обработка ответа для страницы 6
+[2025-09-25 21:17:23] Страница 6 - запрос успешен
+[2025-09-25 21:17:23] Структура ответа страницы 6: ["meta","resumes"]
+[2025-09-25 21:17:23] Страница 6 - найдено 50 резюме (в поле resumes)
+[2025-09-25 21:17:23] Обработка ответа для страницы 7
+[2025-09-25 21:17:23] Страница 7 - запрос успешен
+[2025-09-25 21:17:23] Структура ответа страницы 7: ["meta","resumes"]
+[2025-09-25 21:17:23] Страница 7 - найдено 50 резюме (в поле resumes)
+[2025-09-25 21:17:23] Обработка ответа для страницы 8
+[2025-09-25 21:17:23] Страница 8 - запрос успешен
+[2025-09-25 21:17:23] Структура ответа страницы 8: ["meta","resumes"]
+[2025-09-25 21:17:23] Страница 8 - найдено 50 резюме (в поле resumes)
+[2025-09-25 21:17:23] Обработка ответа для страницы 9
+[2025-09-25 21:17:23] Страница 9 - запрос успешен
+[2025-09-25 21:17:23] Структура ответа страницы 9: ["meta","resumes"]
+[2025-09-25 21:17:23] Страница 9 - найдено 50 резюме (в поле resumes)
+[2025-09-25 21:17:23] Обработка ответа для страницы 10
+[2025-09-25 21:17:23] Страница 10 - запрос успешен
+[2025-09-25 21:17:23] Структура ответа страницы 10: ["meta","resumes"]
+[2025-09-25 21:17:23] Страница 10 - найдено 50 резюме (в поле resumes)
+[2025-09-25 21:17:23] === ИТОГИ ПОИСКА ===
+[2025-09-25 21:17:23] Успешных запросов: 10
+[2025-09-25 21:17:23] Ошибок: 0
+[2025-09-25 21:17:23] Всего найдено резюме: 500
+[2025-09-25 21:17:23] Переход к сохранению результатов
